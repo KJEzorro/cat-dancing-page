@@ -1,0 +1,68 @@
+@import '../styles/animations.css';
+
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 320px;
+  width: 280px;
+}
+
+.particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.note {
+  position: absolute;
+  bottom: 80px;
+  left: var(--pos);
+  font-size: 1.6rem;
+  animation: floatNote 2s ease-out infinite;
+  animation-delay: var(--delay);
+  will-change: transform, opacity;
+}
+
+.catWrapper {
+  position: relative;
+  will-change: transform;
+  cursor: pointer;
+}
+
+.dancing {
+  animation: dance var(--duration, 0.8s) ease-in-out infinite;
+}
+
+.cat {
+  width: 160px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,0.4));
+}
+
+/* 반응형 */
+@media (max-width: 480px) {
+  .stage {
+    height: 260px;
+    width: 240px;
+  }
+  .cat {
+    width: 130px;
+  }
+}
+
+.shadow {
+  width: 120px;
+  height: 20px;
+  background: radial-gradient(ellipse, rgba(0,0,0,0.4) 0%, transparent 70%);
+  border-radius: 50%;
+  margin-top: 4px;
+}
+
+.shadowAnimate {
+  animation: shadowPulse 0.8s ease-in-out infinite;
+}

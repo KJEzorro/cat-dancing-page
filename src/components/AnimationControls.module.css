@@ -1,0 +1,70 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.toggleBtn {
+  padding: 14px 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  will-change: transform;
+  letter-spacing: 0.05em;
+}
+
+.toggleBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+.toggleBtn:active {
+  transform: translateY(0);
+}
+
+.playing {
+  background: linear-gradient(135deg, #ff6b9d, #c44dff);
+  color: white;
+  box-shadow: 0 4px 16px rgba(196, 77, 255, 0.4);
+}
+
+.paused {
+  background: linear-gradient(135deg, #00d2ff, #3a7bd5);
+  color: white;
+  box-shadow: 0 4px 16px rgba(0, 210, 255, 0.4);
+}
+
+.speedGroup {
+  display: flex;
+  gap: 10px;
+}
+
+.speedBtn {
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  border: 2px solid rgba(255,255,255,0.2);
+  border-radius: 30px;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.7);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  backdrop-filter: blur(4px);
+}
+
+.speedBtn:hover {
+  border-color: rgba(255,255,255,0.5);
+  color: white;
+  background: rgba(255,255,255,0.15);
+}
+
+.speedBtn.active {
+  border-color: #ff6b9d;
+  color: white;
+  background: rgba(255,107,157,0.25);
+  box-shadow: 0 0 12px rgba(255,107,157,0.3);
+}

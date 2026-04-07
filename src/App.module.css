@@ -1,0 +1,48 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.title {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 900;
+  color: white;
+  text-shadow: 0 0 30px rgba(255,107,157,0.6), 0 2px 8px rgba(0,0,0,0.4);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: clamp(0.9rem, 3vw, 1.15rem);
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 8px;
+  min-height: 1.5em;
+}
+
+.hint {
+  margin-top: 24px;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.35);
+}
+
+/* 태블릿 */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.2rem;
+  }
+}
+
+/* 모바일 */
+@media (max-width: 480px) {
+  .title {
+    font-size: 1.8rem;
+  }
+  .hint {
+    font-size: 0.78rem;
+  }
+}
